@@ -38,12 +38,16 @@ const Hero: React.FC = () => {
                 </div>
 
                 <div className="hero-right">
-                    <div className="hero-video-card">
-                        <img src="/assets/hero-1.png" alt="Creator video edit" />
-                        <div className="video-caption">
-                            <span className="caption-pill">THAT IS</span>
+                    <div className="hero-video-card-container">
+                        <div className="hero-video-card-gradient" />
+                        <div className="hero-video-card-inner">
+                            <img src="/assets/hero-1.png" alt="Creator video edit" />
+                            <div className="video-caption">
+                                <span className="caption-pill">THAT IS</span>
+                            </div>
+                            <div className="filmstrip-badge">● REC</div>
                         </div>
-                        <div className="filmstrip-badge">● REC</div>
+                        <div className="hero-video-card-glow" />
                     </div>
                 </div>
             </div>
